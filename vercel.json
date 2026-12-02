@@ -1,0 +1,9 @@
+{
+  "buildCommand": "python -m pip install -r requirements.txt && python -m pygbag --build .",
+  "outputDirectory": "build/web",
+  "functions": {
+    "api/generate.py": {
+      "maxDuration": 60
+    }
+  }
+}
