@@ -3,7 +3,6 @@
   "services": {
     "frontend": {
       "root": "game/",
-      "framework": "other",
       "buildCommand": "python -m pip install -r requirements.txt && python -c \"import importlib.util, pathlib, shutil; p=pathlib.Path(importlib.util.find_spec('pygame').origin).parent; shutil.rmtree(p/'examples', ignore_errors=True)\" && python -m pygbag --build .",
       "outputDirectory": "build/web"
     },
